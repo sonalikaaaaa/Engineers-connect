@@ -1,0 +1,40 @@
+image: node:20.11.0
+
+pipelines:
+  branches:
+    master:
+      - step:
+          name: CDK Synth - TechsupportBackendStack
+          oidc: true
+          caches:
+            - node
+          working_directory: techsupport.backend
+          script:
+            - export AWS_REGION=us-east-1
+            - export AWS_ROLE_ARN=$STAGING_AWS_ROLE_ARN
+            - export AWS_WEB_IDENTITY_TOKEN_FILE=$(pwd)/web-identity-token
+            - echo $BITBUCKET_STEP_OIDC_TOKEN > $(pwd)/web-identity-token
+            - npm ci
+            - npm run buildlayer
+            - npm run build
+            - npx cdk synth TechsupportBackendStack
+          artifacts:
+            - cdk.out/**
+
+      - step:
+          name: CDK Deploy - TechsupportBackendStack
+          oidc: true
+          caches:
+            - node
+          working_directory: techsupport.backend
+          script:
+            - export AWS_REGION=us-east-1
+            - export AWS_ROLE_ARN=$STAGING_AWS_ROLE_ARN
+            - export AWS_WEB_IDENTITY_TOKEN_FILE=$(pwd)/web-identity-token
+            - echo $BITBUCKET_STEP_OIDC_TOKEN > $(pwd)/web-identity-token
+            - npm ci
+            - npm run buildlayer
+            - npm run build
+            - npx cdk deploy TechsupportBackendStack --require-approval never
+          services:
+            - docker

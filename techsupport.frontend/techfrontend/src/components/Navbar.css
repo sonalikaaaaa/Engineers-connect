@@ -1,0 +1,23 @@
+.navbar {
+  padding: 1rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.navbar a, .navbar button {
+  display: inline-block;
+  margin-right: 1rem;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(45deg, #007bff, #00bfff);
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  transition: transform 0.2s, box-shadow 0.3s;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.navbar a:hover, .navbar button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(0,191,255,0.8);
+}

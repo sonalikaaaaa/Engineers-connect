@@ -1,0 +1,180 @@
+/* Universal button style */
+/*button {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(30, 144, 255, 0.7);
+}
+
+/* Input and select (searchbars, textboxes) styling 
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  margin-bottom: 0.5rem;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1e90ff;
+  box-shadow: 0 0 10px rgba(30, 144, 255, 0.6);
+}
+ src/styles/GlobalBackground.css 
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  /*background: url('../../public/images/image1.jpg') no-repeat center center fixed;
+  background-color: white;
+  background-size: cover;
+  color: black; /* Default text color 
+}
+
+/* Optional: make content stand out over the image 
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  /*background: rgba(0, 0, 0, 0.5); /* semi-transparent overlay 
+  z-index: -1;
+}
+
+/* Engineer names styling 
+.engineer-name {
+  color: black;
+  transition: transform 0.3s, text-shadow 0.3s;
+  display: inline-block;
+}
+
+.engineer-name:hover {
+  transform: scale(1.2);
+  text-shadow: 0 0 10px #00ffff; /* glowing effect 
+}
+.auth-input {
+  width: 100%;
+  max-width: 300px;  /* ⬅️ sets a good standard size 
+  padding: 10px;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: box-shadow 0.3s;
+}
+
+.auth-input:focus {
+  box-shadow: 0 0 10px rgba(173, 216, 230, 0.7);
+  outline: none;
+}
+*/
+
+/* Universal button style */
+button {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(30, 144, 255, 0.7);
+}
+
+/* Input and select (searchbars, textboxes) styling */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 2px solid black; /* solid black border throughout */
+  transition: box-shadow 0.3s, border-color 0.3s;
+  margin-bottom: 0.5rem;
+  box-sizing: border-box;
+  background-color: white;
+  color: black;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: black; /* keep black border on focus */
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3); /* subtle black shadow on focus */
+}
+
+/* src/styles/GlobalBackground.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: white;
+  background-size: cover;
+  color: black; /* Default text color */
+}
+
+/* Optional: make content stand out over the image */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  /* background: rgba(0, 0, 0, 0.5); */
+  z-index: -1;
+}
+
+/* Engineer names styling */
+.engineer-name {
+  color: black;
+  transition: transform 0.3s, text-shadow 0.3s;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.engineer-name:hover {
+  transform: scale(1.2);
+  text-shadow: 0 0 10px #00ffff; /* glowing effect */
+}
+
+/* Auth input fields */
+.auth-input {
+  width: 100%;
+  max-width: 300px;  /* good standard size */
+  padding: 10px;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 2px solid black; /* consistent black border */
+  transition: box-shadow 0.3s;
+  background-color: white;
+  color: black;
+}
+
+.auth-input:focus {
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+  outline: none;
+}

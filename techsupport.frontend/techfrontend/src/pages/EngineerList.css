@@ -1,0 +1,103 @@
+.engineer-list-container {
+  display: flex;
+  gap: 1rem;
+}
+
+.engineer-list {
+  flex: 1;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.engineer-item {
+  background-color: #fff8b0; /* butter yellow */
+  margin-bottom: 0.5rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 2px solid transparent; /* default transparent border */
+  color: black;
+  transition: transform 0.2s, border-color 0.2s;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.engineer-item:hover {
+  border-color: #7bb661; /* sap green border on hover */
+}
+
+.engineer-map {
+  flex: 1;
+  height: 400px;
+}
+
+.location-search {
+  height: 30px;
+  width: 400px;
+  max-width: 100%;
+  border: 2px solid black; /* 🟩 persistent black border */
+  padding: 0 10px;
+  border-radius: 5px;
+  outline: none;
+}
+
+.radius-options {
+  display: inline-flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.radius-option {
+  color: black;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+}
+/*
+.radius-option input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid black;  🟩 always black border 
+  border-radius: 50%;
+  outline: none;
+  transition: 0.2s;
+  background-color: white;
+}
+
+.radius-option input[type="radio"]:checked {
+  background-color: green;
+  border-color: black;
+}*/
+.radius-option input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid black; /* black border always */
+  border-radius: 50%;
+  outline: none;
+  background-color: white; /* always white */
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.2s;
+}
+
+.radius-option input[type="radio"]:focus {
+  outline: none; /* remove blue glow */
+  box-shadow: none;
+}
+
+.radius-option input[type="radio"]:checked::after {
+  content: "";
+  display: block;
+  width: 10px;
+  height: 10px;
+  background-color: green; /* sap green fill for subcircle */
+  border-radius: 50%;
+  position: relative;
+  top: 2px;
+  left: 2px;
+}

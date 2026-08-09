@@ -1,0 +1,32 @@
+{
+  "name": "techsupport.backend",
+  "version": "0.1.0",
+  "bin": {
+    "techsupport.backend": "bin/techsupport.backend.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "cdk": "cdk",
+    "buildlayer": "npm run prep:layers && npm run build:mysql2 && npm run build:awssdk && npm run build:csvparser && npm run build:jsonwebtoken",
+    "prep:layers": "mkdir -p layers/mysql2-layer/nodejs && mkdir -p layers/aws-sdk-layer/nodejs && mkdir -p layers/csv-parser-layer/nodejs && mkdir -p layers/jsonwebtoken-layer/nodejs",
+    "build:mysql2": "cd layers/mysql2-layer/nodejs && npm init -y && npm i mysql2",
+    "build:awssdk": "cd layers/aws-sdk-layer/nodejs && npm init -y && npm i aws-sdk",
+    "build:jsonwebtoken": "cd layers/jsonwebtoken-layer/nodejs && npm init -y && npm i jsonwebtoken",
+    "build:csvparser": "cd layers/csv-parser-layer/nodejs && npm init -y && npm i csv-parser"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "22.7.9",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "aws-cdk": "2.1018.1",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.6.3"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.200.1",
+    "constructs": "^10.0.0"
+  }
+}
